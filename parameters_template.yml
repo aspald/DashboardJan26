@@ -1,0 +1,10 @@
+# TEMPLATE: Copy this to parameters.yml and fill in your local paths
+repo_base: "C:\\Path\\To\\Your\\Repo"
+sharepoint_base: "C:\\Path\\To\\Your\\SharePoint"
+data_base: "C:\\Path\\To\\Your\\DataSources"
+clearinghouse_server: "your-server-address"
+clearinghouse_user: "your-email@waterboards.ca.gov"
+ear_server: "reportmanager.waterboards.ca.gov,1542"
+open_data_files: "C:\\Path\\To\\Your\\OpenData"
+HOST: 'https://data.ca.gov'
+KEY: 'your-api-key'

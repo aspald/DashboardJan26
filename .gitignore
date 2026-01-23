@@ -1,1 +1,16 @@
-.Rproj.user
+# --- Local Configuration (DO NOT COMMIT) ---
+parameters.yml
+
+# --- R specific ---
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- OS specific ---
+Thumbs.db
+.DS_Store
+
+# --- Data ---
+# If you have a local data folder, ignore the actual files but keep the folder
+data/*
+!data/.gitkeep
